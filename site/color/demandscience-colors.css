@@ -1,0 +1,17 @@
+:root {
+  /* Primary */
+  --white: #FFFFFF;
+  --cobalt: #0024E6;
+  --ink: #0A0F1E;
+  /* Secondary */
+  --sky: #8FC1FF;
+  --ice: #D6E4FF;
+  --mist: #F4F9FF;
+  --slate-5: #F7F7F9;
+  --slate: #56607A;
+  /* Tertiary */
+  --navy: #00126B;
+  --azure: #4C7DFF;
+  --steel: #74829F;
+  --fog: #C9D3E3;
+}
